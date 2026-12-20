@@ -1,0 +1,1501 @@
+{
+  "state": {
+    "queue": [
+      {
+        "songId": "jE8Mj",
+        "source": "radio",
+        "addedBy": "system",
+        "track": {
+          "id": "jE8Mj",
+          "provider": "audius",
+          "providerTrackId": "jE8Mj",
+          "title": "Sad pale lover",
+          "artist": "Ten de Vils",
+          "artists": [
+            "Ten de Vils"
+          ],
+          "artistHandle": "10dV",
+          "artistId": "77279",
+          "album": null,
+          "artwork": "https://audius-03.staked.cloud/content/QmXi7U8NzPJtj3TecpJZTStoFeUsFX6sjWvaL2BQd2LmFk/480x480.jpg",
+          "artworkMirrors": [
+            "https://v.monophonic.digital/content/QmXi7U8NzPJtj3TecpJZTStoFeUsFX6sjWvaL2BQd2LmFk/480x480.jpg",
+            "https://val011.open-audio-validator.com/content/QmXi7U8NzPJtj3TecpJZTStoFeUsFX6sjWvaL2BQd2LmFk/480x480.jpg"
+          ],
+          "duration": 198,
+          "durationMs": 198000,
+          "bpm": 80,
+          "musicalKey": "B minor",
+          "genre": "Pop",
+          "mood": "Melancholy",
+          "tags": [
+            "pop",
+            "ballad",
+            "singersongwriter"
+          ],
+          "playCount": 1980,
+          "favoriteCount": 44,
+          "releaseDate": "2022-02-02T07:21:10Z",
+          "permalink": "/10dV/sad-pale-lover",
+          "license": "All rights reserved",
+          "explicit": false,
+          "isStreamable": true,
+          "streamUrl": "https://api.audius.co/v1/tracks/jE8Mj/stream?app_name=moodflow",
+          "previewUrl": null,
+          "fullPlaybackAvailable": true,
+          "isPreview": false,
+          "externalUrl": "/10dV/sad-pale-lover",
+          "isrc": null
+        }
+      },
+      {
+        "songId": "P6vVN",
+        "source": "radio",
+        "addedBy": "system",
+        "track": {
+          "id": "P6vVN",
+          "provider": "audius",
+          "providerTrackId": "P6vVN",
+          "title": "All cards on you - sad pop song",
+          "artist": "Ten de Vils",
+          "artists": [
+            "Ten de Vils"
+          ],
+          "artistHandle": "10dV",
+          "artistId": "77279",
+          "album": null,
+          "artwork": "https://audius-discovery-1.altego.net/content/QmYxKtzDsQcgqSa3hsnjFHvPctLmckKabMHQjxd2ph4z87/480x480.jpg",
+          "artworkMirrors": [
+            "https://val006.open-audio-validator.com/content/QmYxKtzDsQcgqSa3hsnjFHvPctLmckKabMHQjxd2ph4z87/480x480.jpg",
+            "https://creatornode.audius.co/content/QmYxKtzDsQcgqSa3hsnjFHvPctLmckKabMHQjxd2ph4z87/480x480.jpg",
+            "https://v.monophonic.digital/content/QmYxKtzDsQcgqSa3hsnjFHvPctLmckKabMHQjxd2ph4z87/480x480.jpg"
+          ],
+          "duration": 189,
+          "durationMs": 189000,
+          "bpm": 172,
+          "musicalKey": "A minor",
+          "genre": "Pop",
+          "mood": "Melancholy",
+          "tags": [],
+          "playCount": 1649,
+          "favoriteCount": 35,
+          "releaseDate": "2022-09-15T07:25:45Z",
+          "permalink": "/10dV/all-cards-on-you-sad-pop-song",
+          "license": "All rights reserved",
+          "explicit": false,
+          "isStreamable": true,
+          "streamUrl": "https://api.audius.co/v1/tracks/P6vVN/stream?app_name=moodflow",
+          "previewUrl": null,
+          "fullPlaybackAvailable": true,
+          "isPreview": false,
+          "externalUrl": "/10dV/all-cards-on-you-sad-pop-song",
+          "isrc": null
+        }
+      },
+      {
+        "songId": "l5aVWqb",
+        "source": "radio",
+        "addedBy": "system",
+        "track": {
+          "id": "l5aVWqb",
+          "provider": "audius",
+          "providerTrackId": "l5aVWqb",
+          "title": "It Makes Me Sad",
+          "artist": "Marin Rylee",
+          "artists": [
+            "Marin Rylee"
+          ],
+          "artistHandle": "MarinRylee",
+          "artistId": "174894112",
+          "album": null,
+          "artwork": "https://audius-content-14.figment.io/content/01JVZDD6Z689FK6946MV86ZJYZ/480x480.jpg",
+          "artworkMirrors": [
+            "https://val013.open-audio-validator.com/content/01JVZDD6Z689FK6946MV86ZJYZ/480x480.jpg",
+            "https://val005.open-audio-validator.com/content/01JVZDD6Z689FK6946MV86ZJYZ/480x480.jpg",
+            "https://v.monophonic.digital/content/01JVZDD6Z689FK6946MV86ZJYZ/480x480.jpg"
+          ],
+          "duration": 221,
+          "durationMs": 221000,
+          "bpm": 144,
+          "musicalKey": "G minor",
+          "genre": "Pop",
+          "mood": "Melancholy",
+          "tags": [
+            "Hearbreak",
+            "Lonely",
+            "Romance"
+          ],
+          "playCount": 9,
+          "favoriteCount": 12,
+          "releaseDate": "2021-07-09T05:00:00Z",
+          "permalink": "/MarinRylee/it-makes-me-sad",
+          "license": "All rights reserved",
+          "explicit": false,
+          "isStreamable": true,
+          "streamUrl": "https://api.audius.co/v1/tracks/l5aVWqb/stream?app_name=moodflow",
+          "previewUrl": null,
+          "fullPlaybackAvailable": true,
+          "isPreview": false,
+          "externalUrl": "/MarinRylee/it-makes-me-sad",
+          "isrc": null
+        }
+      },
+      {
+        "songId": "VQBQN",
+        "source": "radio",
+        "addedBy": "system",
+        "track": {
+          "id": "VQBQN",
+          "provider": "audius",
+          "providerTrackId": "VQBQN",
+          "title": "Sad Girls Club",
+          "artist": "I M U R",
+          "artists": [
+            "I M U R"
+          ],
+          "artistHandle": "weareIMUR",
+          "artistId": "166950",
+          "album": null,
+          "artwork": "https://v.monophonic.digital/content/QmeZxfq1oNDLyxwCvBSxSquoDU1Q8yN6dpKMhBn5n6LZYv/480x480.jpg",
+          "artworkMirrors": [
+            "https://audius-creator-13.theblueprint.xyz/content/QmeZxfq1oNDLyxwCvBSxSquoDU1Q8yN6dpKMhBn5n6LZYv/480x480.jpg",
+            "https://audius-creator-9.theblueprint.xyz/content/QmeZxfq1oNDLyxwCvBSxSquoDU1Q8yN6dpKMhBn5n6LZYv/480x480.jpg",
+            "https://audius-02.staked.cloud/content/QmeZxfq1oNDLyxwCvBSxSquoDU1Q8yN6dpKMhBn5n6LZYv/480x480.jpg"
+          ],
+          "duration": 175,
+          "durationMs": 175000,
+          "bpm": 136,
+          "musicalKey": "B minor",
+          "genre": "Pop",
+          "mood": "Melancholy",
+          "tags": [
+            "altpop",
+            "bedroompop",
+            "rnbae",
+            "genrebending",
+            "imur"
+          ],
+          "playCount": 5029,
+          "favoriteCount": 34,
+          "releaseDate": "2021-05-05T10:02:00Z",
+          "permalink": "/weareIMUR/sad-girls-club-395160",
+          "license": "All rights reserved",
+          "explicit": false,
+          "isStreamable": true,
+          "streamUrl": "https://api.audius.co/v1/tracks/VQBQN/stream?app_name=moodflow",
+          "previewUrl": null,
+          "fullPlaybackAvailable": true,
+          "isPreview": false,
+          "externalUrl": "/weareIMUR/sad-girls-club-395160",
+          "isrc": null
+        }
+      },
+      {
+        "songId": "dGAjMOM",
+        "source": "radio",
+        "addedBy": "system",
+        "track": {
+          "id": "dGAjMOM",
+          "provider": "audius",
+          "providerTrackId": "dGAjMOM",
+          "title": "apothecarys love song. (lola]",
+          "artist": "Sunset Voices",
+          "artists": [
+            "Sunset Voices"
+          ],
+          "artistHandle": "SunsetVoices",
+          "artistId": "695524756",
+          "album": null,
+          "artwork": "https://audius-content-1.figment.io/content/01K8JM8HBYEXB5W61AKKAHMKJH/480x480.jpg",
+          "artworkMirrors": [
+            "https://v.monophonic.digital/content/01K8JM8HBYEXB5W61AKKAHMKJH/480x480.jpg",
+            "https://val020.open-audio-validator.com/content/01K8JM8HBYEXB5W61AKKAHMKJH/480x480.jpg",
+            "https://cn3.mainnet.audiusindex.org/content/01K8JM8HBYEXB5W61AKKAHMKJH/480x480.jpg"
+          ],
+          "duration": 213,
+          "durationMs": 213000,
+          "bpm": 128,
+          "musicalKey": "C major",
+          "genre": "Pop",
+          "mood": "Melancholy",
+          "tags": [],
+          "playCount": 66,
+          "favoriteCount": 32,
+          "releaseDate": "2025-10-27T10:43:57Z",
+          "permalink": "/SunsetVoices/apothecarys-love-song-lola",
+          "license": null,
+          "explicit": false,
+          "isStreamable": true,
+          "streamUrl": "https://api.audius.co/v1/tracks/dGAjMOM/stream?app_name=moodflow",
+          "previewUrl": null,
+          "fullPlaybackAvailable": true,
+          "isPreview": false,
+          "externalUrl": "/SunsetVoices/apothecarys-love-song-lola",
+          "isrc": null
+        }
+      }
+    ],
+    "context": {
+      "type": "radio",
+      "seedSongId": "zy7GP",
+      "shuffle": false,
+      "repeat": "off"
+    },
+    "repeat": "off",
+    "shuffle": false,
+    "currentId": "zy7GP",
+    "currentTrack": {
+      "id": "zy7GP",
+      "provider": "audius",
+      "providerTrackId": "zy7GP",
+      "title": "Another lover - sad love song",
+      "artist": "Ten de Vils",
+      "artists": [
+        "Ten de Vils"
+      ],
+      "artistHandle": "10dV",
+      "artistId": "77279",
+      "album": null,
+      "artwork": "https://audius-creator-4.theblueprint.xyz/content/QmZd561QTzVpUU6JhdLiGZ4iQLAvEon8CgaXvXSxf61ziv/480x480.jpg",
+      "artworkMirrors": [
+        "https://val013.open-audio-validator.com/content/QmZd561QTzVpUU6JhdLiGZ4iQLAvEon8CgaXvXSxf61ziv/480x480.jpg",
+        "https://v.monophonic.digital/content/QmZd561QTzVpUU6JhdLiGZ4iQLAvEon8CgaXvXSxf61ziv/480x480.jpg",
+        "https://audius-creator-7.theblueprint.xyz/content/QmZd561QTzVpUU6JhdLiGZ4iQLAvEon8CgaXvXSxf61ziv/480x480.jpg"
+      ],
+      "duration": 180,
+      "bpm": 145,
+      "musicalKey": "B minor",
+      "genre": "Pop",
+      "mood": "Melancholy",
+      "tags": [],
+      "playCount": 8851,
+      "favoriteCount": 52,
+      "releaseDate": "2022-08-27T18:00:20Z",
+      "permalink": "/10dV/another-lover-sad-love-song",
+      "license": "All rights reserved",
+      "explicit": false,
+      "streamUrl": "https://api.audius.co/v1/tracks/zy7GP/stream?app_name=moodflow",
+      "previewUrl": null,
+      "externalUrl": "/10dV/another-lover-sad-love-song",
+      "isrc": null
+    },
+    "position": 0,
+    "volume": 0.9,
+    "updatedAt": "2026-12-20T14:31:27.957Z"
+  },
+  "history": [
+    {
+      "track": {
+        "id": "zy7GP",
+        "provider": "audius",
+        "providerTrackId": "zy7GP",
+        "title": "Another lover - sad love song",
+        "artist": "Ten de Vils",
+        "artists": [
+          "Ten de Vils"
+        ],
+        "artistHandle": "10dV",
+        "artistId": "77279",
+        "album": null,
+        "artwork": "https://audius-creator-4.theblueprint.xyz/content/QmZd561QTzVpUU6JhdLiGZ4iQLAvEon8CgaXvXSxf61ziv/480x480.jpg",
+        "artworkMirrors": [
+          "https://val013.open-audio-validator.com/content/QmZd561QTzVpUU6JhdLiGZ4iQLAvEon8CgaXvXSxf61ziv/480x480.jpg",
+          "https://v.monophonic.digital/content/QmZd561QTzVpUU6JhdLiGZ4iQLAvEon8CgaXvXSxf61ziv/480x480.jpg",
+          "https://audius-creator-7.theblueprint.xyz/content/QmZd561QTzVpUU6JhdLiGZ4iQLAvEon8CgaXvXSxf61ziv/480x480.jpg"
+        ],
+        "duration": 180,
+        "durationMs": 180000,
+        "bpm": 145,
+        "musicalKey": "B minor",
+        "genre": "Pop",
+        "mood": "Melancholy",
+        "tags": [],
+        "playCount": 8851,
+        "favoriteCount": 52,
+        "releaseDate": "2022-08-27T18:00:20Z",
+        "permalink": "/10dV/another-lover-sad-love-song",
+        "license": "All rights reserved",
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://api.audius.co/v1/tracks/zy7GP/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/10dV/another-lover-sad-love-song",
+        "isrc": null
+      },
+      "position": 1,
+      "duration": 180,
+      "playedAt": "2026-12-20T14:31:34.113Z"
+    },
+    {
+      "track": {
+        "id": "3OZkoV8",
+        "provider": "audius",
+        "providerTrackId": "3OZkoV8",
+        "title": "love_mashup_bollywood_mashup_slowed_reverb___love_romantic_songs",
+        "artist": "NFThunk",
+        "artists": [
+          "NFThunk"
+        ],
+        "artistHandle": "NFThunk",
+        "artistId": "105264095",
+        "album": null,
+        "artwork": "https://val007.open-audio-validator.com/content/01HW791M9XP67WXDS0Q4S1QBSC/480x480.jpg",
+        "artworkMirrors": [
+          "https://v.monophonic.digital/content/01HW791M9XP67WXDS0Q4S1QBSC/480x480.jpg",
+          "https://audius-discovery-3.altego.net/content/01HW791M9XP67WXDS0Q4S1QBSC/480x480.jpg"
+        ],
+        "duration": 1466,
+        "durationMs": 1466000,
+        "bpm": 165,
+        "musicalKey": "C minor",
+        "genre": "Lo-Fi",
+        "mood": "Romantic",
+        "tags": [
+          "mashup",
+          "bollywood",
+          "love",
+          "lovelyricsmashup",
+          "remixtheromance",
+          "mixitupwithlove",
+          "feelthelovemix",
+          "lofi",
+          "romantic"
+        ],
+        "playCount": 31,
+        "favoriteCount": 4,
+        "releaseDate": "2024-04-24T05:26:49Z",
+        "permalink": "/NFThunk/love_mashup_bollywood_mashup_slowed_reverb___love_romantic_songs",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/3OZkoV8/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/NFThunk/love_mashup_bollywood_mashup_slowed_reverb___love_romantic_songs",
+        "isrc": null
+      },
+      "position": 177,
+      "duration": 1466,
+      "playedAt": "2026-10-22T09:08:43.913Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1845442588",
+        "provider": "itunes",
+        "providerTrackId": "1845442588",
+        "title": "Aaye Shri Ram",
+        "artist": "SADHO BAND",
+        "artists": [
+          "SADHO BAND"
+        ],
+        "artistHandle": "sadho-band",
+        "artistId": "1619295912",
+        "album": "Aaye Shri Ram - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/72/43/a8724395-2f37-41ec-7559-cb305ff9f1a8/199538790863.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/72/43/a8724395-2f37-41ec-7559-cb305ff9f1a8/199538790863.jpg/600x600bb.jpg"
+        ],
+        "duration": 360,
+        "durationMs": 360000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Devotional & Spiritual",
+        "mood": null,
+        "tags": [
+          "Devotional & Spiritual",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2005-01-01T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/aaye-shri-ram/1845442586?i=1845442588&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/18/c6/9118c69e-8665-89c6-56fa-2c1e44bd0bcb/mzaf_3582240214320541230.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/18/c6/9118c69e-8665-89c6-56fa-2c1e44bd0bcb/mzaf_3582240214320541230.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/aaye-shri-ram/1845442586?i=1845442588&uo=4",
+        "isrc": null
+      },
+      "position": 18,
+      "duration": 30,
+      "playedAt": "2026-10-22T09:08:23.912Z"
+    },
+    {
+      "track": {
+        "id": "PjmAN",
+        "provider": "audius",
+        "providerTrackId": "PjmAN",
+        "title": "jericho tiktok duet",
+        "artist": "Dopel Jones",
+        "artists": [
+          "Dopel Jones"
+        ],
+        "artistHandle": "Iamdopel",
+        "artistId": "163983",
+        "album": null,
+        "artwork": "https://v.monophonic.digital/content/QmZBq9xkfHF5ytbfLJwE5g1rF6kFcefsg3K5uVHdeanCww/480x480.jpg",
+        "artworkMirrors": [
+          "https://val020.open-audio-validator.com/content/QmZBq9xkfHF5ytbfLJwE5g1rF6kFcefsg3K5uVHdeanCww/480x480.jpg",
+          "https://audius-creator-10.theblueprint.xyz/content/QmZBq9xkfHF5ytbfLJwE5g1rF6kFcefsg3K5uVHdeanCww/480x480.jpg",
+          "https://val003.open-audio-validator.com/content/QmZBq9xkfHF5ytbfLJwE5g1rF6kFcefsg3K5uVHdeanCww/480x480.jpg"
+        ],
+        "duration": 32,
+        "durationMs": 32000,
+        "bpm": 155,
+        "musicalKey": "G minor",
+        "genre": "Folk",
+        "mood": "Romantic",
+        "tags": [
+          "love",
+          "romantic",
+          "soundcloud",
+          "jericho",
+          "heart",
+          "stupid",
+          "song",
+          "tiktok",
+          "beautiful",
+          "duet"
+        ],
+        "playCount": 12204,
+        "favoriteCount": 88,
+        "releaseDate": "2021-11-24T07:45:25Z",
+        "permalink": "/Iamdopel/jericho-tiktok-duet",
+        "license": "All rights reserved",
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/PjmAN/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/Iamdopel/jericho-tiktok-duet",
+        "isrc": null
+      },
+      "position": 4,
+      "duration": 32,
+      "playedAt": "2026-10-22T09:08:03.921Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1694316437",
+        "provider": "itunes",
+        "providerTrackId": "1694316437",
+        "title": "4K",
+        "artist": "El Alfa, Darell & Noriel",
+        "artists": [
+          "El Alfa",
+          "Darell",
+          "Noriel"
+        ],
+        "artistHandle": "el-alfa",
+        "artistId": "382854362",
+        "album": "Dembow Worldwide Hits Teteo 42",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/a0/c6/50a0c653-fd67-7b8c-f4ec-1353a78bc838/197189236969.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/a0/c6/50a0c653-fd67-7b8c-f4ec-1353a78bc838/197189236969.jpg/600x600bb.jpg"
+        ],
+        "duration": 202,
+        "durationMs": 202000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Latin",
+        "mood": null,
+        "tags": [
+          "Latin",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2020-03-12T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/4k/1694316143?i=1694316437&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/0e/f0/6d0ef0bd-194c-287f-6525-7d8d96c82724/mzaf_13452576158646901262.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/0e/f0/6d0ef0bd-194c-287f-6525-7d8d96c82724/mzaf_13452576158646901262.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/4k/1694316143?i=1694316437&uo=4",
+        "isrc": null
+      },
+      "position": 27,
+      "duration": 30,
+      "playedAt": "2026-10-22T09:07:53.915Z"
+    },
+    {
+      "track": {
+        "id": "gm6M5ZZ",
+        "provider": "audius",
+        "providerTrackId": "gm6M5ZZ",
+        "title": "💔 Sad Love Song Smooth R&B Trap Type Beat - Relax Bro",
+        "artist": "Surce",
+        "artists": [
+          "Surce"
+        ],
+        "artistHandle": "SurceBeats",
+        "artistId": "127265",
+        "album": null,
+        "artwork": "https://audius-creator-11.theblueprint.xyz/content/QmPffFY6nw35itsWom3A6eJDZ4Zf2bVAEW3xRSgqzFV9fP/480x480.jpg",
+        "artworkMirrors": [
+          "https://audius-01.staked.cloud/content/QmPffFY6nw35itsWom3A6eJDZ4Zf2bVAEW3xRSgqzFV9fP/480x480.jpg",
+          "https://audius-content-4.figment.io/content/QmPffFY6nw35itsWom3A6eJDZ4Zf2bVAEW3xRSgqzFV9fP/480x480.jpg",
+          "https://v.monophonic.digital/content/QmPffFY6nw35itsWom3A6eJDZ4Zf2bVAEW3xRSgqzFV9fP/480x480.jpg"
+        ],
+        "duration": 266,
+        "durationMs": 266000,
+        "bpm": 130,
+        "musicalKey": "E flat minor",
+        "genre": "R&B/Soul",
+        "mood": "Romantic",
+        "tags": [
+          "sad",
+          "love",
+          "song",
+          "smooth",
+          "rnb",
+          "trap",
+          "type",
+          "beat",
+          "typebeat",
+          "beats"
+        ],
+        "playCount": 4160,
+        "favoriteCount": 31,
+        "releaseDate": "2023-03-25T03:24:45Z",
+        "permalink": "/SurceBeats/💔-sad-love-song-smooth-rb-trap-type-beat-relax-bro",
+        "license": "All rights reserved",
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/gm6M5ZZ/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/SurceBeats/💔-sad-love-song-smooth-rb-trap-type-beat-relax-bro",
+        "isrc": null
+      },
+      "position": 0,
+      "duration": 266,
+      "playedAt": "2026-10-22T09:07:20.990Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1690659015",
+        "provider": "itunes",
+        "providerTrackId": "1690659015",
+        "title": "4K",
+        "artist": "El Alfa, Darell & Noriel",
+        "artists": [
+          "El Alfa",
+          "Darell",
+          "Noriel"
+        ],
+        "artistHandle": "el-alfa",
+        "artistId": "382854362",
+        "album": "4K - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/78/e3/5c/78e35c60-c4b6-32d8-3666-10e5c24ec9bd/197189039256.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/78/e3/5c/78e35c60-c4b6-32d8-3666-10e5c24ec9bd/197189039256.jpg/600x600bb.jpg"
+        ],
+        "duration": 202,
+        "durationMs": 202000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Urbano latino",
+        "mood": null,
+        "tags": [
+          "Urbano latino",
+          "song",
+          "Alternative",
+          "Latin"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2020-03-12T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/4k/1690659001?i=1690659015&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/69/ed/c869eda3-1961-20dc-2b7e-ec510bd36faf/mzaf_3766237366072202743.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/69/ed/c869eda3-1961-20dc-2b7e-ec510bd36faf/mzaf_3766237366072202743.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/4k/1690659001?i=1690659015&uo=4",
+        "isrc": null
+      },
+      "position": 26,
+      "duration": 30,
+      "playedAt": "2026-10-22T09:06:40.990Z"
+    },
+    {
+      "track": {
+        "id": "2z5Gp",
+        "provider": "audius",
+        "providerTrackId": "2z5Gp",
+        "title": "tinder love",
+        "artist": "fukkfashion",
+        "artists": [
+          "fukkfashion"
+        ],
+        "artistHandle": "sadface",
+        "artistId": "35837",
+        "album": null,
+        "artwork": "https://v.monophonic.digital/content/Qmf2nYEfeaLDuNri6qjqGhYcRiuL4LyMRFsfLJVM4y6Lh7/480x480.jpg",
+        "artworkMirrors": [
+          "https://audius-02.staked.cloud/content/Qmf2nYEfeaLDuNri6qjqGhYcRiuL4LyMRFsfLJVM4y6Lh7/480x480.jpg",
+          "https://audius-content-3.figment.io/content/Qmf2nYEfeaLDuNri6qjqGhYcRiuL4LyMRFsfLJVM4y6Lh7/480x480.jpg",
+          "https://audius-creator-9.theblueprint.xyz/content/Qmf2nYEfeaLDuNri6qjqGhYcRiuL4LyMRFsfLJVM4y6Lh7/480x480.jpg"
+        ],
+        "duration": 184,
+        "durationMs": 184000,
+        "bpm": 142,
+        "musicalKey": "F major",
+        "genre": "Hip-Hop/Rap",
+        "mood": "Romantic",
+        "tags": [
+          "tindr",
+          "love",
+          "remix",
+          "2021",
+          "song",
+          "romantic",
+          "singer",
+          "dance",
+          "new",
+          "randb"
+        ],
+        "playCount": 301,
+        "favoriteCount": 45,
+        "releaseDate": "2021-04-26T10:50:05Z",
+        "permalink": "/sadface/tinder-love-379734",
+        "license": "All rights reserved",
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/2z5Gp/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/sadface/tinder-love-379734",
+        "isrc": null
+      },
+      "position": 85,
+      "duration": 184,
+      "playedAt": "2026-10-22T09:06:10.994Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1865004121",
+        "provider": "itunes",
+        "providerTrackId": "1865004121",
+        "title": "Dil e Umeed",
+        "artist": "SADHO BAND",
+        "artists": [
+          "SADHO BAND"
+        ],
+        "artistHandle": "sadho-band",
+        "artistId": "1619295912",
+        "album": "Dil e Umeed - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/71/bf/6771bff6-3e73-c23e-9d12-1daee6af718f/8447536854196.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/71/bf/6771bff6-3e73-c23e-9d12-1daee6af718f/8447536854196.jpg/600x600bb.jpg"
+        ],
+        "duration": 419,
+        "durationMs": 419000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Punjabi",
+        "mood": null,
+        "tags": [
+          "Punjabi",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2025-12-26T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/dil-e-umeed/1865004120?i=1865004121&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/37/3a/27373a1a-6c1c-d7d5-6901-3e11701260c7/mzaf_5354628847243697331.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/37/3a/27373a1a-6c1c-d7d5-6901-3e11701260c7/mzaf_5354628847243697331.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/dil-e-umeed/1865004120?i=1865004121&uo=4",
+        "isrc": null
+      },
+      "position": 29,
+      "duration": 30,
+      "playedAt": "2026-10-22T09:04:40.992Z"
+    },
+    {
+      "track": {
+        "id": "PkPgJ",
+        "provider": "audius",
+        "providerTrackId": "PkPgJ",
+        "title": "Stop Right Here (sad song mix)",
+        "artist": "David Lee Louthan",
+        "artists": [
+          "David Lee Louthan"
+        ],
+        "artistHandle": "dll",
+        "artistId": "207526",
+        "album": null,
+        "artwork": "https://v.monophonic.digital/content/QmWcNgYF9a7Jyg8Y3LBKrnmFKY64FpQ9ootfkBryxKZpEk/480x480.jpg",
+        "artworkMirrors": [
+          "https://validator.soundmaxx.xyz/content/QmWcNgYF9a7Jyg8Y3LBKrnmFKY64FpQ9ootfkBryxKZpEk/480x480.jpg",
+          "https://val012.open-audio-validator.com/content/QmWcNgYF9a7Jyg8Y3LBKrnmFKY64FpQ9ootfkBryxKZpEk/480x480.jpg",
+          "https://audius-discovery-2.altego.net/content/QmWcNgYF9a7Jyg8Y3LBKrnmFKY64FpQ9ootfkBryxKZpEk/480x480.jpg"
+        ],
+        "duration": 188,
+        "durationMs": 188000,
+        "bpm": 140,
+        "musicalKey": "B major",
+        "genre": "Rock",
+        "mood": "Melancholy",
+        "tags": [
+          "sadsongs",
+          "sad",
+          "songs",
+          "tik",
+          "tok",
+          "psychedelic",
+          "rock",
+          "rockstar",
+          "breakup",
+          "drumandbass"
+        ],
+        "playCount": 12155,
+        "favoriteCount": 29,
+        "releaseDate": "2021-08-07T20:03:00Z",
+        "permalink": "/dll/stop-right-here-sad-song-mix",
+        "license": "All rights reserved",
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/PkPgJ/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/dll/stop-right-here-sad-song-mix",
+        "isrc": null
+      },
+      "position": 15,
+      "duration": 188,
+      "playedAt": "2026-10-22T09:04:00.986Z"
+    },
+    {
+      "track": {
+        "id": "Q4yQkv3",
+        "provider": "audius",
+        "providerTrackId": "Q4yQkv3",
+        "title": "Party",
+        "artist": "Manzobeat",
+        "artists": [
+          "Manzobeat"
+        ],
+        "artistHandle": "manzobeat",
+        "artistId": "188933",
+        "album": null,
+        "artwork": "https://v.monophonic.digital/content/baeaaaiqseaejicofpljlwqsqew5awco43fbizyboavbegsmi3cea2hax5wrbg/480x480.jpg",
+        "artworkMirrors": [
+          "https://val001.open-audio-validator.com/content/baeaaaiqseaejicofpljlwqsqew5awco43fbizyboavbegsmi3cea2hax5wrbg/480x480.jpg",
+          "https://val018.open-audio-validator.com/content/baeaaaiqseaejicofpljlwqsqew5awco43fbizyboavbegsmi3cea2hax5wrbg/480x480.jpg",
+          "https://audius-content-6.figment.io/content/baeaaaiqseaejicofpljlwqsqew5awco43fbizyboavbegsmi3cea2hax5wrbg/480x480.jpg"
+        ],
+        "duration": 135,
+        "durationMs": 135000,
+        "bpm": 128,
+        "musicalKey": "B flat minor",
+        "genre": "Electronic",
+        "mood": "Fiery",
+        "tags": [
+          "party",
+          "electronic",
+          "edm",
+          "fiery",
+          "energy",
+          "exciting",
+          "upbeat",
+          "drop",
+          "festival",
+          "club"
+        ],
+        "playCount": 97,
+        "favoriteCount": 20,
+        "releaseDate": "2026-06-24T22:00:00Z",
+        "permalink": "/manzobeat/party-1",
+        "license": "All rights reserved",
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/Q4yQkv3/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/manzobeat/party-1",
+        "isrc": null
+      },
+      "position": 19,
+      "duration": 135,
+      "playedAt": "2026-10-22T08:50:28.068Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1730521703",
+        "provider": "itunes",
+        "providerTrackId": "1730521703",
+        "title": "Baby Don't Stop",
+        "artist": "Chedey Garcia",
+        "artists": [
+          "Chedey Garcia"
+        ],
+        "artistHandle": "chedey-garcia",
+        "artistId": "828432724",
+        "album": "Tech House Bangers, Vol. 1",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/79/6c/02796cee-7d75-2398-5b4c-ad378ffe46c9/5057272569266_cover.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/79/6c/02796cee-7d75-2398-5b4c-ad378ffe46c9/5057272569266_cover.jpg/600x600bb.jpg"
+        ],
+        "duration": 366,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "House",
+        "mood": null,
+        "tags": [
+          "House",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2020-01-31T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/baby-dont-stop/1730521701?i=1730521703&uo=4",
+        "license": null,
+        "explicit": false,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/64/62/96/64629673-a1a6-e618-850b-3d382274ab99/mzaf_316859277690449911.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/64/62/96/64629673-a1a6-e618-850b-3d382274ab99/mzaf_316859277690449911.plus.aac.p.m4a",
+        "externalUrl": "https://music.apple.com/us/album/baby-dont-stop/1730521701?i=1730521703&uo=4",
+        "isrc": null
+      },
+      "position": 0,
+      "duration": 366,
+      "playedAt": "2026-10-22T08:50:03.405Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1247940102",
+        "provider": "itunes",
+        "providerTrackId": "1247940102",
+        "title": "Beliver",
+        "artist": "Chedey Garcia",
+        "artists": [
+          "Chedey Garcia"
+        ],
+        "artistHandle": "chedey-garcia",
+        "artistId": "828432724",
+        "album": "NoBody Can Follow Me - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b1/06/6f/b1066fd7-289c-521d-7818-8276afa091a6/cover.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b1/06/6f/b1066fd7-289c-521d-7818-8276afa091a6/cover.jpg/600x600bb.jpg"
+        ],
+        "duration": 331,
+        "durationMs": 331000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "House",
+        "mood": null,
+        "tags": [
+          "House",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2017-07-17T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/beliver/1247939649?i=1247940102&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/5e/3e/025e3ec0-6252-7bb7-db64-1d2e21be19a6/mzaf_9320106087348263233.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/5e/3e/025e3ec0-6252-7bb7-db64-1d2e21be19a6/mzaf_9320106087348263233.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/beliver/1247939649?i=1247940102&uo=4",
+        "isrc": null
+      },
+      "position": 6,
+      "duration": 30,
+      "playedAt": "2026-10-22T08:49:50.559Z"
+    },
+    {
+      "track": {
+        "id": "2RlmWB1",
+        "provider": "audius",
+        "providerTrackId": "2RlmWB1",
+        "title": "Lofi Love Mashup | Non-Stop Bollywood Lofi Songs",
+        "artist": "NFThunk",
+        "artists": [
+          "NFThunk"
+        ],
+        "artistHandle": "NFThunk",
+        "artistId": "105264095",
+        "album": null,
+        "artwork": "https://v.monophonic.digital/content/01JVVDR9CEBZAB4TANE62V6RAT/480x480.jpg",
+        "artworkMirrors": [
+          "https://val018.open-audio-validator.com/content/01JVVDR9CEBZAB4TANE62V6RAT/480x480.jpg",
+          "https://audius-creator-14.theblueprint.xyz/content/01JVVDR9CEBZAB4TANE62V6RAT/480x480.jpg",
+          "https://val007.open-audio-validator.com/content/01JVVDR9CEBZAB4TANE62V6RAT/480x480.jpg"
+        ],
+        "duration": 1030,
+        "durationMs": 1030000,
+        "bpm": 133,
+        "musicalKey": "E flat major",
+        "genre": "Electronic",
+        "mood": "Tender",
+        "tags": [
+          "lofilovemashup",
+          "bollywoodlofi",
+          "romanticmashup",
+          "lofisongs",
+          "chillbollywood",
+          "nonstoplofi",
+          "lovesongs",
+          "lofibeats",
+          "lofivibes",
+          "hindilofi"
+        ],
+        "playCount": 161,
+        "favoriteCount": 12,
+        "releaseDate": "2025-05-22T07:20:56Z",
+        "permalink": "/NFThunk/lofi-love-mashup-|-non-stop-bollywood-lofi-songs",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/2RlmWB1/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/NFThunk/lofi-love-mashup-|-non-stop-bollywood-lofi-songs",
+        "isrc": null
+      },
+      "position": 46,
+      "duration": 1031,
+      "playedAt": "2026-10-22T08:41:29.247Z"
+    },
+    {
+      "track": {
+        "id": "b4Q836y",
+        "provider": "audius",
+        "providerTrackId": "b4Q836y",
+        "title": "Relaxing Lofi Bollywood Songs Mashup | Slowed + Reverb",
+        "artist": "NFThunk",
+        "artists": [
+          "NFThunk"
+        ],
+        "artistHandle": "NFThunk",
+        "artistId": "105264095",
+        "album": null,
+        "artwork": "https://v.monophonic.digital/content/01JW0NZ4J0F7QAZKC5SEDK6Y9Y/480x480.jpg",
+        "artworkMirrors": [
+          "https://val018.open-audio-validator.com/content/01JW0NZ4J0F7QAZKC5SEDK6Y9Y/480x480.jpg",
+          "https://audius-creator-16.theblueprint.xyz/content/01JW0NZ4J0F7QAZKC5SEDK6Y9Y/480x480.jpg",
+          "https://audius-discovery-2.altego.net/content/01JW0NZ4J0F7QAZKC5SEDK6Y9Y/480x480.jpg"
+        ],
+        "duration": 1647,
+        "durationMs": 1647000,
+        "bpm": 142,
+        "musicalKey": "C major",
+        "genre": "Electronic",
+        "mood": "Romantic",
+        "tags": [
+          "lofimashup",
+          "relaxinglofi",
+          "bollywoodlofi",
+          "slowedreverb",
+          "lofisongs",
+          "chillbollywood",
+          "lofibeats",
+          "mashup",
+          "remix",
+          "hindilofi"
+        ],
+        "playCount": 258,
+        "favoriteCount": 9,
+        "releaseDate": "2025-05-24T08:26:36Z",
+        "permalink": "/NFThunk/relaxing-lofi-bollywood-songs-mashup-|-slowed-reverb",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/b4Q836y/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/NFThunk/relaxing-lofi-bollywood-songs-mashup-|-slowed-reverb",
+        "isrc": null
+      },
+      "position": 1647,
+      "duration": 1647,
+      "playedAt": "2026-10-22T08:40:39.245Z"
+    },
+    {
+      "track": {
+        "id": "BOkqRQ",
+        "provider": "audius",
+        "providerTrackId": "BOkqRQ",
+        "title": "Michael Porter (ft. Mitika) - BOLLYWOOD",
+        "artist": "MichaelPorterMusic",
+        "artists": [
+          "MichaelPorterMusic"
+        ],
+        "artistHandle": "2010spopmusic",
+        "artistId": "7504",
+        "album": null,
+        "artwork": "https://v.monophonic.digital/content/01K60DRVES0MWSMHWXC8WJ6CQN/480x480.jpg",
+        "artworkMirrors": [
+          "https://audius-creator-15.theblueprint.xyz/content/01K60DRVES0MWSMHWXC8WJ6CQN/480x480.jpg",
+          "https://audius-creator-6.theblueprint.xyz/content/01K60DRVES0MWSMHWXC8WJ6CQN/480x480.jpg",
+          "https://val013.open-audio-validator.com/content/01K60DRVES0MWSMHWXC8WJ6CQN/480x480.jpg"
+        ],
+        "duration": 132,
+        "durationMs": 132000,
+        "bpm": 130,
+        "musicalKey": "F minor",
+        "genre": "Electronic",
+        "mood": null,
+        "tags": [
+          "dance",
+          "edm",
+          "electronic",
+          "india",
+          "bollywood"
+        ],
+        "playCount": 33,
+        "favoriteCount": 48,
+        "releaseDate": "2025-09-25T12:32:49Z",
+        "permalink": "/2010spopmusic/michael-porter-ft-mitika-bollywood",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/BOkqRQ/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/2010spopmusic/michael-porter-ft-mitika-bollywood",
+        "isrc": null
+      },
+      "position": 3,
+      "duration": 133,
+      "playedAt": "2026-10-22T08:40:09.245Z"
+    },
+    {
+      "track": {
+        "id": "vWqYO",
+        "provider": "audius",
+        "providerTrackId": "vWqYO",
+        "title": "Arijit Singh_ Agar Tum Sath Ho _ Alka Yagnik_ A.R. Rehman_ Irshad Kamil(MP3_160K)",
+        "artist": "Emash Chakma",
+        "artists": [
+          "Emash Chakma"
+        ],
+        "artistHandle": "emash_chakma",
+        "artistId": "425934",
+        "album": null,
+        "artwork": "https://audius-creator-8.theblueprint.xyz/content/QmVkyHe9f26V6guEaavCyqyRfHqN8L7p5QbxfSSuGAmSc8/480x480.jpg",
+        "artworkMirrors": [
+          "https://val008.open-audio-validator.com/content/QmVkyHe9f26V6guEaavCyqyRfHqN8L7p5QbxfSSuGAmSc8/480x480.jpg",
+          "https://v.monophonic.digital/content/QmVkyHe9f26V6guEaavCyqyRfHqN8L7p5QbxfSSuGAmSc8/480x480.jpg",
+          "https://cn4.mainnet.audiusindex.org/content/QmVkyHe9f26V6guEaavCyqyRfHqN8L7p5QbxfSSuGAmSc8/480x480.jpg"
+        ],
+        "duration": 341,
+        "durationMs": 341000,
+        "bpm": 123,
+        "musicalKey": "E flat major",
+        "genre": "Classical",
+        "mood": "Romantic",
+        "tags": [],
+        "playCount": 601,
+        "favoriteCount": 3,
+        "releaseDate": "2022-02-19T05:37:20Z",
+        "permalink": "/emash_chakma/arijit-singh_-agar-tum-sath-ho-_-alka-yagnik_-ar-rehman_-irshad-kamilmp3_160k",
+        "license": "All rights reserved",
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/vWqYO/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/emash_chakma/arijit-singh_-agar-tum-sath-ho-_-alka-yagnik_-ar-rehman_-irshad-kamilmp3_160k",
+        "isrc": null
+      },
+      "position": 16,
+      "duration": 341,
+      "playedAt": "2026-10-22T08:39:19.246Z"
+    },
+    {
+      "track": {
+        "id": "WYwqv",
+        "provider": "audius",
+        "providerTrackId": "WYwqv",
+        "title": "Arijit Ka Galaa",
+        "artist": "Sharang Waks",
+        "artists": [
+          "Sharang Waks"
+        ],
+        "artistHandle": "sharangg",
+        "artistId": "298478",
+        "album": null,
+        "artwork": "https://cn1.mainnet.audiusindex.org/content/QmVX4KZwMbHueSGfz2GqH6sW7xx6HiRFGMxMAvjga7VfUQ/480x480.jpg",
+        "artworkMirrors": [
+          "https://v.audius.rickyrombo.com/content/QmVX4KZwMbHueSGfz2GqH6sW7xx6HiRFGMxMAvjga7VfUQ/480x480.jpg",
+          "https://v.monophonic.digital/content/QmVX4KZwMbHueSGfz2GqH6sW7xx6HiRFGMxMAvjga7VfUQ/480x480.jpg",
+          "https://audius-creator-11.theblueprint.xyz/content/QmVX4KZwMbHueSGfz2GqH6sW7xx6HiRFGMxMAvjga7VfUQ/480x480.jpg"
+        ],
+        "duration": 243,
+        "durationMs": 243000,
+        "bpm": 132,
+        "musicalKey": "A flat major",
+        "genre": "Acoustic",
+        "mood": "Easygoing",
+        "tags": [
+          "acoustic",
+          "original",
+          "guitar",
+          "hindi"
+        ],
+        "playCount": 674,
+        "favoriteCount": 3,
+        "releaseDate": "2021-11-24T04:15:30Z",
+        "permalink": "/sharangg/arijit-ka-galaa",
+        "license": "All rights reserved",
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://discoveryprovider.audius.co/v1/tracks/WYwqv/stream?app_name=moodflow",
+        "previewUrl": null,
+        "fullPlaybackAvailable": true,
+        "isPreview": false,
+        "externalUrl": "/sharangg/arijit-ka-galaa",
+        "isrc": null
+      },
+      "position": 60,
+      "duration": 243,
+      "playedAt": "2026-10-22T08:38:59.281Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1584627502",
+        "provider": "itunes",
+        "providerTrackId": "1584627502",
+        "title": "Tahli De Kaante",
+        "artist": "Harinder Sandhu",
+        "artists": [
+          "Harinder Sandhu"
+        ],
+        "artistHandle": "harinder-sandhu",
+        "artistId": "383727090",
+        "album": "Tahli De Kaante - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/15/37/9f153792-a920-aec3-6cec-66ffd46e75f8/3616403957963.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/15/37/9f153792-a920-aec3-6cec-66ffd46e75f8/3616403957963.jpg/600x600bb.jpg"
+        ],
+        "duration": 287,
+        "durationMs": 287000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Pop",
+        "mood": null,
+        "tags": [
+          "Pop",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2020-02-06T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/tahli-de-kaante/1584627500?i=1584627502&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/db/40/b1db4031-1c39-642a-1312-c2676f899631/mzaf_925564842567330953.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/db/40/b1db4031-1c39-642a-1312-c2676f899631/mzaf_925564842567330953.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/tahli-de-kaante/1584627500?i=1584627502&uo=4",
+        "isrc": null
+      },
+      "position": 4,
+      "duration": 30,
+      "playedAt": "2026-10-22T08:38:29.250Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1696444871",
+        "provider": "itunes",
+        "providerTrackId": "1696444871",
+        "title": "ISHQA VE",
+        "artist": "Harinder Sandhu",
+        "artists": [
+          "Harinder Sandhu"
+        ],
+        "artistHandle": "harinder-sandhu",
+        "artistId": "383727090",
+        "album": "ISHQA VE - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/51/e7/7a/51e77a9b-6471-205d-45cf-5f15caba7c84/artwork.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/51/e7/7a/51e77a9b-6471-205d-45cf-5f15caba7c84/artwork.jpg/600x600bb.jpg"
+        ],
+        "duration": 315,
+        "durationMs": 315000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Worldwide",
+        "mood": null,
+        "tags": [
+          "Worldwide",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2023-07-08T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/ishqa-ve/1696444870?i=1696444871&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c4/c3/04/c4c304fb-ff80-8c3a-5df1-8bcca6aeb306/mzaf_8744893409794681859.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c4/c3/04/c4c304fb-ff80-8c3a-5df1-8bcca6aeb306/mzaf_8744893409794681859.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/ishqa-ve/1696444870?i=1696444871&uo=4",
+        "isrc": null
+      },
+      "position": 29,
+      "duration": 30,
+      "playedAt": "2026-10-22T08:38:19.248Z"
+    },
+    {
+      "track": {
+        "id": "itunes:6821629099",
+        "provider": "itunes",
+        "providerTrackId": "6821629099",
+        "title": "Parwati (Acoustic Version)",
+        "artist": "Sadho Band",
+        "artists": [
+          "Sadho Band"
+        ],
+        "artistHandle": "sadho-band",
+        "artistId": "6798795929",
+        "album": "Parwati (Acoustic Version) - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/e5/c5/25e5c5b3-cb7c-8f6a-4526-69fac1d8109d/7333596232351.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/e5/c5/25e5c5b3-cb7c-8f6a-4526-69fac1d8109d/7333596232351.jpg/600x600bb.jpg"
+        ],
+        "duration": 179,
+        "durationMs": 179000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Soul",
+        "mood": null,
+        "tags": [
+          "Soul",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2026-09-30T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/parwati-acoustic-version/6821629098?i=6821629099&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/44/7c/c0447c8f-cae8-9d52-8ab2-f03e7af304d0/mzaf_7392248674971852804.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/44/7c/c0447c8f-cae8-9d52-8ab2-f03e7af304d0/mzaf_7392248674971852804.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/parwati-acoustic-version/6821629098?i=6821629099&uo=4",
+        "isrc": null
+      },
+      "position": 8,
+      "duration": 30,
+      "playedAt": "2026-10-22T08:37:39.255Z"
+    },
+    {
+      "track": {
+        "id": "itunes:6804294174",
+        "provider": "itunes",
+        "providerTrackId": "6804294174",
+        "title": "Tum Utho Siya Singaar Karo",
+        "artist": "Sadho Band",
+        "artists": [
+          "Sadho Band"
+        ],
+        "artistHandle": "sadho-band",
+        "artistId": "6798795929",
+        "album": "Tum Utho Siya Singaar Karo - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/92/4d/8f924d9e-cea8-c289-08c1-b637a377ea36/7333595208524.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/92/4d/8f924d9e-cea8-c289-08c1-b637a377ea36/7333595208524.jpg/600x600bb.jpg"
+        ],
+        "duration": 345,
+        "durationMs": 345000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Soul",
+        "mood": null,
+        "tags": [
+          "Soul",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2026-08-22T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/tum-utho-siya-singaar-karo/6804294172?i=6804294174&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/a9/09/86a9094f-89e0-833b-0c86-58414e1a2316/mzaf_314955264463906524.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/a9/09/86a9094f-89e0-833b-0c86-58414e1a2316/mzaf_314955264463906524.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/tum-utho-siya-singaar-karo/6804294172?i=6804294174&uo=4",
+        "isrc": null
+      },
+      "position": 6,
+      "duration": 30,
+      "playedAt": "2026-10-22T08:37:29.259Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1866789132",
+        "provider": "itunes",
+        "providerTrackId": "1866789132",
+        "title": "Garba Special",
+        "artist": "SADHO BAND",
+        "artists": [
+          "SADHO BAND"
+        ],
+        "artistHandle": "sadho-band",
+        "artistId": "1619295912",
+        "album": "Garba Special - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/f2/b5/22f2b526-2c4d-a43c-bade-b4bfa8df610d/0199739520825.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/f2/b5/22f2b526-2c4d-a43c-bade-b4bfa8df610d/0199739520825.jpg/600x600bb.jpg"
+        ],
+        "duration": 212,
+        "durationMs": 212000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Punjabi Pop",
+        "mood": null,
+        "tags": [
+          "Punjabi Pop",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2025-09-20T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/garba-special/1866789131?i=1866789132&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/6f/f7/db6ff710-1058-0373-e03e-bf07d9c5e8c0/mzaf_7314008404584090584.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/6f/f7/db6ff710-1058-0373-e03e-bf07d9c5e8c0/mzaf_7314008404584090584.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/garba-special/1866789131?i=1866789132&uo=4",
+        "isrc": null
+      },
+      "position": 28,
+      "duration": 30,
+      "playedAt": "2026-10-22T08:37:19.251Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1863970471",
+        "provider": "itunes",
+        "providerTrackId": "1863970471",
+        "title": "Ishqa Ve",
+        "artist": "SADHO BAND",
+        "artists": [
+          "SADHO BAND"
+        ],
+        "artistHandle": "sadho-band",
+        "artistId": "1619295912",
+        "album": "Ishqa Ve - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/8d/bd/608dbd11-af84-97ea-0e76-b49237f7e394/8447536845231.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/8d/bd/608dbd11-af84-97ea-0e76-b49237f7e394/8447536845231.jpg/600x600bb.jpg"
+        ],
+        "duration": 56,
+        "durationMs": 56000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Haryanvi",
+        "mood": null,
+        "tags": [
+          "Haryanvi",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2025-12-16T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/ishqa-ve/1863970470?i=1863970471&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/ea/0a/21ea0a74-d29f-2b75-0355-ed1aefd62b3c/mzaf_13932709679779688525.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/ea/0a/21ea0a74-d29f-2b75-0355-ed1aefd62b3c/mzaf_13932709679779688525.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/ishqa-ve/1863970470?i=1863970471&uo=4",
+        "isrc": null
+      },
+      "position": 8,
+      "duration": 30,
+      "playedAt": "2026-10-22T08:35:49.255Z"
+    },
+    {
+      "track": {
+        "id": "itunes:1445827354",
+        "provider": "itunes",
+        "providerTrackId": "1445827354",
+        "title": "Ishqa Ve",
+        "artist": "Rahat Fateh Ali Khan & Nooran Lal",
+        "artists": [
+          "Rahat Fateh Ali Khan",
+          "Nooran Lal"
+        ],
+        "artistHandle": "rahat-fateh-ali-khan",
+        "artistId": "136221927",
+        "album": "Ishqa Ve - Single",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/16/b9/39/16b939f7-ebd7-d96c-4bfb-61198527faa6/Ishqa-Ve_3000.jpg/600x600bb.jpg",
+        "artworkMirrors": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/16/b9/39/16b939f7-ebd7-d96c-4bfb-61198527faa6/Ishqa-Ve_3000.jpg/600x600bb.jpg"
+        ],
+        "duration": 352,
+        "durationMs": 352000,
+        "bpm": null,
+        "musicalKey": null,
+        "genre": "Indian Pop",
+        "mood": null,
+        "tags": [
+          "Indian Pop",
+          "song"
+        ],
+        "playCount": 0,
+        "favoriteCount": 0,
+        "releaseDate": "2018-12-06T12:00:00Z",
+        "permalink": "https://music.apple.com/us/album/ishqa-ve/1445827352?i=1445827354&uo=4",
+        "license": null,
+        "explicit": false,
+        "isStreamable": true,
+        "streamUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/1d/a9/731da997-345a-839d-1972-60bdaaef8f13/mzaf_2805312551652107643.plus.aac.p.m4a",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/1d/a9/731da997-345a-839d-1972-60bdaaef8f13/mzaf_2805312551652107643.plus.aac.p.m4a",
+        "fullPlaybackAvailable": false,
+        "isPreview": true,
+        "externalUrl": "https://music.apple.com/us/album/ishqa-ve/1445827352?i=1445827354&uo=4",
+        "isrc": null
+      },
+      "position": 14,
+      "duration": 30,
+      "playedAt": "2026-10-22T08:35:29.279Z"
+    }
+  ]
+}
