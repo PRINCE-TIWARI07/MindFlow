@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { mkdir, readFile, rename, stat, writeFile } from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { catalogIndex } from './search/index.js';
@@ -8,7 +9,9 @@ import type { Playlist, Track } from './types.js';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = process.env.MOODFLOW_DATA_DIR
   ? path.resolve(process.env.MOODFLOW_DATA_DIR)
-  : path.resolve(here, '../data');
+  : process.env.VERCEL
+    ? path.join(os.tmpdir(), 'moodflow-data')
+    : path.resolve(here, '../data');
 const DATA_FILE = path.join(DATA_DIR, 'playlists.json');
 
 interface Store {

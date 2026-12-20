@@ -1,6 +1,7 @@
 {
   "name": "moodflow",
   "private": true,
+  "type": "module",
   "version": "1.0.0",
   "description": "Mood-driven music player web app",
   "workspaces": [

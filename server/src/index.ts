@@ -705,7 +705,11 @@ if (existsSync(WEB_DIST)) {
   app.get('*', (_req, res) => res.sendFile(path.join(WEB_DIST, 'index.html')));
 }
 
-app.listen(PORT, () => {
-  console.log(`MoodFlow server listening on http://localhost:${PORT}`);
-  void warmMoodPools(['romantic', 'sad', 'chill', 'energetic', 'party']);
-});
+export default app;
+
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`MoodFlow server listening on http://localhost:${PORT}`);
+    void warmMoodPools(['romantic', 'sad', 'chill', 'energetic', 'party']);
+  });
+}
